@@ -267,84 +267,77 @@ export default function Home() {
     }
   }, []);
 
-  // もっと“使いたくなる”トーンにリライト
   const features = [
     {
-      title: "🌍 ワンタップで世界に販売",
-      body: "言語を選ぶだけ。海外のファンにも、いまの魅力をそのまま届けられます。",
+      title: "🛠️ 作るのは運営におまかせ",
+      body: "ページづくり・初期設定は運営がおこないます。パソコンが苦手でも、そのまま始められます。",
     },
     {
-      title: "⚡ 最短60秒で商品公開",
-      body: "タイトル・価格・写真の3点セット。スマホからそのまま出品。",
+      title: "✏️ 更新は、見ているページでその場で",
+      body: "商品・メニュー・お知らせは、そのページの「編集」ボタンから。スマホでいつでも直せます。",
     },
     {
-      title: "🎥 トップ動画で一目惚れ",
-      body: "来店前から“雰囲気”が伝わる。動画で第一印象をアップデート。",
+      title: "🎥 トップ動画で雰囲気が伝わる",
+      body: "来店前からお店の空気感が伝わる。撮影代行もご用意しています。",
     },
     {
-      title: "🤖 テキストはAIにおまかせ",
-      body: "キーワードを入れるだけ。商品説明やお知らせ文をサクッと生成。",
+      title: "🤖 AIがお客さまの質問に24時間回答",
+      body: "メニュー・営業時間・予約方法などを、お店の情報をもとにAIが答えます。",
     },
     {
-      title: "🈳 多言語UIにワンクリック対応",
-      body: "英・仏・独・西・伊・中（簡/繁）・韓・日ほか。表示は自由、購入は主要国から。",
+      title: "🌏 16言語で自動表示",
+      body: "日本語で書くだけで、英語・中国語・韓国語など16言語に自動で翻訳して表示します。",
     },
     {
-      title: "🧩 SNSと相性バツグン",
-      body: "リンク共有もスムーズ。発見→購入までの距離をキュッと短縮。",
+      title: "📅 予約もネット販売も",
+      body: "予約カレンダーとネットショップを、必要なお店だけオンにして使えます。",
     },
     {
-      title: "🛠️ 誰でもメンテ簡単",
-      body: "在庫・価格・写真の差し替えが即時反映。思い立ったらすぐ更新。",
+      title: "📈 アクセス解析とAIの改善提案",
+      body: "何人が、いつ、どこから見たかがわかり、AIが次の一手を提案します。",
     },
     {
-      title: "🔎 検索に強い設計",
-      body: "モバイル最適化・高速表示・OGPまで。見つかるための土台を完備。",
+      title: "🔎 検索で見つけてもらう",
+      body: "スマホ最適化・高速表示・Googleに出る内容の設定まで。見つかるための土台をそろえています。",
     },
   ];
 
-  // グローバルECの魅力を“ベネフィット中心”に
-  const globalECPoints = [
-    "世界中の主要国から購入OK。言語は好きに選べて、送り先は自由に指定できます。",
-    "決済はシンプル＆安心のStripe。面倒な設定なしでスムーズにお支払いへ。",
-    "スマホ運用前提のUI。撮って・書いて・公開までのムダを徹底カット。",
-    "集客から販売までを一本化。投稿→ページ→決済まで、迷わない導線設計。",
-    "チーム運用もラク。誰が更新してもデザインが崩れないから“速い”が続く。",
+  // 運営とオーナーの役割分担
+  const howItWorks = [
+    { who: "運営", title: "ページをつくる", body: "ヒアリングをもとに、ページの構成・デザイン・初期設定まで運営がおこないます。" },
+    { who: "オーナー", title: "その場で更新する", body: "新メニューや休業日のお知らせは、見ているページからそのまま更新。業者に頼む待ち時間はありません。" },
+    { who: "AI", title: "文章と案内を手伝う", body: "商品説明やお知らせ文の下書き、お客さまの質問への回答、外国語への翻訳をAIがおこないます。" },
   ];
 
-  // ▼ 追加：AIサポート紹介（ベネフィット表現）
   const aiSupportPoints = [
-    "サイト専用の知識庫を参照。商品・メニュー・住所など“いまの情報”から正確に回答。",
-    "在庫・価格と連携（設定済みサイト）。売切れ時は代替案や入荷案内も提案。",
-    "脱線ガード：意図が曖昧なときは推測せず、聞き返し／問い合わせへ丁寧に誘導。",
-    "やさしい日本語で短く説明。専門用語は極力ひかえます。",
-    "過去の会話を蓄積し、回答の正確性が自動で向上します。",
-    "AIが答えられなかった内容を確認し設定すれば、、次回以降の回答に反映することができます。。",
-    "AIの方針・口調・禁止事項などを事前に自由に指示できます。",
-    "保存時に原文から自動翻訳（最大16言語）。編集は原文のみ、表示は選択言語に自動切替。",
+    "お店の情報（商品・メニュー・営業時間・住所など）をもとに、AIチャットが24時間お客さまに回答します。",
+    "お店独自の言葉は「言葉と説明」のセットで覚えさせられます。AIが答えられなかった質問も、確認して教えれば次から答えます。",
+    "わからないことは推測で答えず、お問い合わせへご案内します。",
+    "商品説明・お知らせ文・ブログの下書きもAIがお手伝いします。",
+    "AI機能は毎月500 AIコインの範囲で使えます（月額にふくまれます）。",
   ];
 
   return (
     <>
       <Head>
         <title>
-          Pageit（ページット）｜スマホで簡単編集できるホームページサブスク
+          Pageit（ページット）｜作るのはおまかせ、更新はスマホでその場で
         </title>
         <meta
           name="description"
-          content="ワンタップで世界に販売。Pageit（ページット）は動画×スマホ×AIで、最短60秒で商品公開＆グローバル対応のストア体験を実現します。"
+          content="Pageit（ページット）は、運営がホームページを作り、オーナーは見ているページからその場で更新できるホームページサービスです。AIチャット・16言語の自動翻訳・予約・ネット販売つきで月額3,980円（税抜）。"
         />
         <meta
           name="keywords"
-          content="Pageit, ページット, ホームページ, EC, グローバルEC, 多言語, スマホ更新, 動画, AI, 中小企業, 個人店舗"
+          content="Pageit, ページット, ホームページ制作, ホームページ, 店舗, サロン, スマホ更新, AIチャット, 多言語, 予約, ネット販売"
         />
         <meta
           property="og:title"
-          content="Pageit（ページット）｜スマホで簡単編集"
+          content="Pageit（ページット）｜作るのはおまかせ、更新はその場で"
         />
         <meta
           property="og:description"
-          content="スマホで“撮って・書いて・出す”。ワンタップで世界に販売できる次世代のホームページ＆EC。"
+          content="ホームページは運営が作成。更新は見ているページからスマホでその場で。AIチャット・16言語・予約・ネット販売つき。"
         />
         <meta
           property="og:image"
@@ -396,7 +389,7 @@ export default function Home() {
           >
             <h1 className="text-[1.5rem] md:text-4xl font-extrabold leading-tight">
               <span className="bg-gradient-to-r from-gray-900 via-gray-800 to-gray-600 bg-clip-text text-transparent tracking-tight">
-                スマホで編集、動画で魅せる。ワンタップで世界に販売。
+                作るのはおまかせ。<br className="sm:hidden" />更新は、見ているページでその場で。
               </span>
             </h1>
           </motion.section>
@@ -436,16 +429,17 @@ export default function Home() {
             className="text-center space-y-1"
           >
             <p className="text-lg text-gray-800/90 max-w-2xl mx-auto">
-              Pageit（ページット）は、動画×スマホ×AIで“育てる”ホームページ。
+              Pageit（ページット）は、運営が作って、オーナーがかんたんに育てるホームページ。
             </p>
             <p className="text-lg text-gray-800/90 max-w-2xl mx-auto">
-              作って終わりじゃない。今日のベストを、今日のうちに世界へ。
+              今日のおすすめを、今日のうちにお客さまへ。
             </p>
           </section>
 
           {/* 特長（スライドショー） */}
           <section id="features" aria-labelledby="features-title">
             <motion.h2
+              id="features-title"
               variants={item}
               className="text-2xl md:text-3xl font-semibold text-center mb-6"
             >
@@ -454,40 +448,37 @@ export default function Home() {
             <FeatureSlideshow items={features} intervalMs={3500} />
           </section>
 
-          {/* グローバルECセクション（ベネフィット訴求） */}
-          <section
-            id="global-ec"
-            aria-labelledby="global-ec-title"
-            className="mt-6"
-          >
+          {/* 役割分担 */}
+          <section id="how" aria-labelledby="how-title" className="mt-6">
             <motion.h2
+              id="how-title"
               variants={item}
               className="text-2xl md:text-3xl font-semibold text-center mb-4"
             >
-              🌐 グローバルECに標準対応
+              運営・オーナー・AIの役割
             </motion.h2>
-            <motion.div
-              variants={item}
-              className="mx-auto max-w-3xl rounded-2xl p-5 md:p-6 bg-white/60 backdrop-blur ring-1 ring-white/50 shadow-[0_8px_30px_rgb(0_0_0_/_0.06)]"
-            >
-              <ul className="list-disc pl-6 space-y-2 text-[15px] md:text-base text-gray-900/90">
-                {globalECPoints.map((t, i) => (
-                  <li key={i}>{t}</li>
-                ))}
-              </ul>
-              <div className="mt-3 text-sm text-gray-700/80">
-                表示言語は自由、配送先は世界の主要国に対応。
-              </div>
-            </motion.div>
+            <motion.ul variants={item} className="mx-auto grid max-w-3xl gap-3 md:grid-cols-3">
+              {howItWorks.map((h) => (
+                <li
+                  key={h.who}
+                  className="rounded-2xl p-5 bg-white/60 backdrop-blur ring-1 ring-white/50 shadow-[0_8px_30px_rgb(0_0_0_/_0.06)]"
+                >
+                  <p className="text-xs font-bold text-fuchsia-700">{h.who}</p>
+                  <p className="mt-1 text-lg font-bold text-gray-900">{h.title}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-800/90">{h.body}</p>
+                </li>
+              ))}
+            </motion.ul>
           </section>
 
-          {/* ▼ 追加：AIサポート紹介 */}
+          {/* AIサポート */}
           <section
             id="ai-support"
             aria-labelledby="ai-support-title"
             className="mt-6"
           >
             <motion.h2
+              id="ai-support-title"
               variants={item}
               className="text-2xl md:text-3xl font-semibold text-center mb-4"
             >
@@ -503,10 +494,61 @@ export default function Home() {
                   <li key={i}>{t}</li>
                 ))}
               </ul>
-              <div className="mt-3 text-sm text-gray-700/80">
-                ※
-                不明点は「わからない」と回答し、問い合わせに丁寧に誘導します。ハルシネーション抑制設計。
+            </motion.div>
+          </section>
+
+          {/* 料金 */}
+          <section id="price" aria-labelledby="price-title" className="mt-6">
+            <motion.h2
+              id="price-title"
+              variants={item}
+              className="text-2xl md:text-3xl font-semibold text-center mb-4"
+            >
+              料金
+            </motion.h2>
+            <motion.div
+              variants={item}
+              className="mx-auto max-w-xl rounded-2xl p-5 md:p-6 bg-white/70 backdrop-blur ring-1 ring-white/50 shadow-[0_8px_30px_rgb(0_0_0_/_0.06)]"
+            >
+              <div className="text-center">
+                <p className="text-sm font-bold text-gray-700">月額</p>
+                <p className="mt-1 whitespace-nowrap text-4xl font-extrabold text-gray-900">
+                  3,980<span className="text-lg">円</span>
+                  <span className="ml-1 text-sm font-medium text-gray-600">（税抜）</span>
+                </p>
+                <p className="text-sm text-gray-600">税込 4,378円</p>
+                <p className="mx-auto mt-3 inline-block rounded-full bg-fuchsia-100 px-3 py-1 text-xs font-bold text-fuchsia-800">
+                  毎月 500 AIコイン付き
+                </p>
+                <p className="mt-3 text-sm text-gray-800">
+                  Pageitの機能は、すべて月額にふくまれます。
+                  <br />
+                  ドメイン・サーバー・SSL（https）の費用もかかりません。
+                </p>
               </div>
+
+              <dl className="mt-5 divide-y divide-gray-200 border-t border-gray-200 text-sm">
+                {[
+                  { label: "初期費用", note: "ページづくり・初期設定", price: "30,000円", tax: "税込 33,000円" },
+                  { label: "撮影代行", note: "ご希望の場合", price: "35,000円", tax: "税込 38,500円" },
+                  { label: "編集代行", note: "ご希望の場合・1回", price: "15,000円", tax: "税込 16,500円" },
+                  { label: "追加のAIコイン", note: "500コイン・6か月有効", price: "1,000円", tax: "税込 1,100円" },
+                ].map((r) => (
+                  <div key={r.label} className="flex items-center justify-between gap-3 py-3">
+                    <dt>
+                      <span className="block font-bold text-gray-900">{r.label}</span>
+                      <span className="block text-xs text-gray-600">{r.note}</span>
+                    </dt>
+                    <dd className="text-right">
+                      <span className="block whitespace-nowrap font-bold text-gray-900">{r.price}</span>
+                      <span className="block whitespace-nowrap text-xs text-gray-600">{r.tax}</span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-3 text-xs text-gray-600">
+                大きい金額は税抜、小さい金額は税込です。AIコインは毎月1日に500コインに戻ります（繰り越しはできません）。
+              </p>
             </motion.div>
           </section>
 

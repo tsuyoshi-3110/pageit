@@ -292,35 +292,34 @@ export default function GuidePage() {
               <p className="font-semibold text-lg text-blue-800">料金</p>
 
               <div className="mt-3 border p-4 rounded shadow bg-blue-50/60">
-                <h3 className="font-bold text-pink-700">制作・導入セット（撮影・編集込み）</h3>
-                <p className="mt-2 text-sm text-gray-700">
-                  プロのカメラマンが撮影・編集。初期セットアップやSEO/OGP、アクセス計測の設定まで一括対応します。
+                <p>
+                  <span className="font-semibold">月額：</span>
+                  <strong>3,980円</strong>（税別・税込4,378円）
+                </p>
+                <p className="text-xs text-gray-600 mt-1">
+                  <strong>ドメイン・サーバー費、SSL（https）、毎月500 AIコインもすべて含まれます。</strong>
+                  Pageitの機能はすべて月額の中で使えます。
                 </p>
 
-                <p className="mt-4">
-                  初期費用：<strong>80,000円</strong>（税別・税込88,000円）
-                </p>
-
-                <ul className="mt-3 text-sm text-gray-700 space-y-1 list-disc list-inside">
-                  <li>プロ撮影・編集一式（トップ動画・画像対応）</li>
-                  <li>初期セットアップ／ページ初期構成</li>
-                  <li>基本SEO／OGP設定・アクセス計測</li>
-                  <li>独自ドメイン／サーバー設定・運用</li>
+                <ul className="mt-4 text-sm text-gray-800 space-y-1.5 text-left">
+                  <li>
+                    初期費用：<strong>30,000円</strong>（税別・税込33,000円）
+                    <span className="block text-xs text-gray-600">ページづくり・初期設定は運営がおこないます</span>
+                  </li>
+                  <li>
+                    撮影代行：<strong>35,000円</strong>（税別・税込38,500円）
+                    <span className="block text-xs text-gray-600">ご希望の場合のみ</span>
+                  </li>
+                  <li>
+                    編集代行：<strong>15,000円</strong>／1回（税別・税込16,500円）
+                    <span className="block text-xs text-gray-600">ご希望の場合のみ</span>
+                  </li>
+                  <li>
+                    追加のAIコイン：<strong>500コイン 1,000円</strong>（税別・税込1,100円）
+                    <span className="block text-xs text-gray-600">購入日から6か月有効</span>
+                  </li>
                 </ul>
-
-                <div className="mt-4 p-3 rounded bg-white/70 border">
-                  <p>
-                    <span className="font-semibold">運用サポート料（毎月）：</span>
-                    <strong>3,980円</strong>（税別・税込4,378円）
-                  </p>
-                  <p className="text-xs text-gray-600 mt-1">
-                    <strong>ドメイン・サーバー費、SSL（https）もすべて含まれます。</strong>
-                    軽微な文言差し替え・画像更新のご相談、技術サポートも含みます。
-                  </p>
-                </div>
               </div>
-
-              <p className="text-sm text-gray-500 mt-2">※キャンペーンは予告なく終了する場合があります</p>
             </div>
 
             {/* CTA */}
